@@ -1,8 +1,8 @@
 #!/bin/bash
 
-read -p "Enter the number :" num
+read -p "Enter the marks :" marks
 
-if [ $num -gt 90 ]
+if [ $marks -gt 90 ]
 then
     echo "GRADE A"
 
