@@ -7,4 +7,4 @@ then
     echo "file is existed"
 else
     echo "file is not existe"
-    
+fi
