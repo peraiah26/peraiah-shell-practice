@@ -1,6 +1,6 @@
 #!/bin/bash
 
-usage= $(df -h /boot | awk 'NR==2 {print $5}' | tr -d '%')
+usage=$(df -h /boot | awk 'NR==2 {print $5}' | tr -d '%')
 
 if [ "$usage" -ge 90 ]; then
     echo "/boot disk usage is critical: $usage%"
