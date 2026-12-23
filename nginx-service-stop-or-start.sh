@@ -1,6 +1,6 @@
 #!/bin/bash
 
-if systemctl is-active --quie t nginx ; then
+if systemctl is-active --quiet nginx ; then
     
     echo "Nginx service is running"
 
