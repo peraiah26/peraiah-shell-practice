@@ -2,7 +2,7 @@
 
 USER_NAME= "peraiah"
 
-if id "$USER_NAME" & 2>/dev/null; then
+if id "$USER_NAME" &>/dev/null; then
 
     echo "USER EXISTS"
 
