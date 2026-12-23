@@ -1,6 +1,6 @@
 #!/bin/bash 
 
-USER_NAME= "peraiah"
+USER_NAME="peraiah"
 
 if id "$USER_NAME" &>/dev/null; then
 
